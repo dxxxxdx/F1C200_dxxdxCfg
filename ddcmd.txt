@@ -1,0 +1,6 @@
+lsblk -o NAME,SIZE,MODEL,TRAN,MOUNTPOINTS /dev/sda
+sudo dd if=/home/dxxdx/pub/soc/buildroot/output/images/sdcard.img of=/dev/sda bs=4M status=progress conv=fsync
+sync
+
+
+看好喽别给自己电脑刷成f1c200

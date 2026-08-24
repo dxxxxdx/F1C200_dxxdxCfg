@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "last": {
+    "buildroot": "/home/dxxdx/pub/soc/buildroot",
+    "uboot": "/home/dxxdx/pub/soc/buildroot/output/images/u-boot-sunxi-with-spl.bin",
+    "kernel": "/home/dxxdx/pub/soc/buildroot/output/images/zImage",
+    "dtb": "/home/dxxdx/pub/soc/buildroot/output/images/dxxdx-5.11.dtb",
+    "rootfs": "/home/dxxdx/pub/soc/buildroot/output/images/rootfs.ext2",
+    "output": "/home/dxxdx/pub/soc/buildroot/output/images/sdcard.img",
+    "boot_mib": 32,
+    "bootargs": "earlycon=uart8250,mmio32,0x01c25400 keep_bootcon console=tty1 console=ttyS0,115200n8 fbcon=font:VGA8x16 ignore_loglevel loglevel=4 initcall_debug root=/dev/mmcblk0p2 rootwait rw",
+    "bootcmd": "echo \"Booting DXXDX F1C200S...\"\n\nsetenv kernel_addr_r 0x81000000\nsetenv fdt_addr_r 0x81f00000\nsetenv bootargs '{{bootargs}}'\n\next4load mmc 0:1 ${kernel_addr_r} /zImage\next4load mmc 0:1 ${fdt_addr_r} /dxxdx.dtb\nbootz ${kernel_addr_r} - ${fdt_addr_r}",
+    "target_device": "/dev/sda",
+    "force": true
+  },
+  "history": [
+    {
+      "buildroot": "/home/dxxdx/pub/soc/buildroot",
+      "uboot": "/home/dxxdx/pub/soc/buildroot/output/images/u-boot-sunxi-with-spl.bin",
+      "kernel": "/home/dxxdx/pub/soc/buildroot/output/images/zImage",
+      "dtb": "/home/dxxdx/pub/soc/buildroot/output/images/dxxdx-5.11.dtb",
+      "rootfs": "/home/dxxdx/pub/soc/buildroot/output/images/rootfs.ext2",
+      "output": "/home/dxxdx/pub/soc/buildroot/output/images/sdcard.img",
+      "boot_mib": 32,
+      "bootargs": "earlycon=uart8250,mmio32,0x01c25400 keep_bootcon console=tty1 console=ttyS0,115200n8 fbcon=font:VGA8x16 ignore_loglevel loglevel=4 initcall_debug root=/dev/mmcblk0p2 rootwait rw",
+      "bootcmd": "echo \"Booting DXXDX F1C200S...\"\n\nsetenv kernel_addr_r 0x81000000\nsetenv fdt_addr_r 0x81f00000\nsetenv bootargs '{{bootargs}}'\n\next4load mmc 0:1 ${kernel_addr_r} /zImage\next4load mmc 0:1 ${fdt_addr_r} /dxxdx.dtb\nbootz ${kernel_addr_r} - ${fdt_addr_r}",
+      "target_device": "/dev/sda",
+      "force": true,
+      "saved_at": "2026-08-24 21:36:29"
+    }
+  ]
+}
